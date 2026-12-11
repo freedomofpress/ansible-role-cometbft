@@ -10,6 +10,7 @@
     show-node-id
   register: nodeid_cmd
   changed_when: false
+  check_mode: false  # read-only; lets --check render real peer strings
 
 - name: Save the node ID as a fact
   ansible.builtin.set_fact:
